@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GoodDay</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #fafafa;
+  color: #07544f;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* Banner */
+.banner {
+  width: 100%;
+  text-align: center;
+  padding-top: 150px; /* jarak navbar */
+  position: relative;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(6px);
+}
+
+.logo1 {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  height: 70px;
+  width: auto;
+  z-index: 11;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #07544f;
+  font-weight: 600;
+  font-size: 17px;
+  text-transform: uppercase;
+  padding: 6px 10px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: white;
+  background-color: #07544f;
+}
+
+/* Video */
+.banner video {
+  width: 700px; /* ukuran tetap seperti komputer */
+  height: auto;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Judul */
+.content h1 {
+  margin-top: 20px;
+  font-size: 42px; /* ukuran tetap */
+  color: #07544f;
+  font-weight: 700;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Tombol */
+button {
+  margin-top: 20px;
+  background-color: #07544f;
+  color: white;
+  border: none;
+  padding: 14px 45px; /* ukuran tetap */
+  font-size: 18px;
+  border-radius: 35px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  background-color: #0a6a63;
+  transform: scale(1.05);
+}
+
+/* Responsive: hapus scaling */
+@media (max-width: 768px) {
+  .navbar ul li a {
+    font-size: 17px; /* tetap sama */
+    padding: 6px 10px; /* tetap sama */
+  }
+
+  .logo1 {
+    height: 70px; /* tetap sama */
+  }
+
+  .banner video {
+    width: 700px; /* tetap sama */
+  }
+
+  .content h1 {
+    font-size: 42px; /* tetap sama */
+  }
+
+  button {
+    padding: 14px 45px; /* tetap sama */
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* semua ukuran tetap sama seperti komputer */
+  .navbar ul li a {
+    font-size: 17px;
+    padding: 6px 10px;
+  }
+
+  .logo1 {
+    height: 70px;
+  }
+
+  .banner video {
+    width: 700px;
+  }
+
+  .content h1 {
+    font-size: 42px;
+  }
+
+  button {
+    padding: 14px 45px;
+    font-size: 18px;
+  }
+}
+
+</style>
+</head>
+<body>
+
+  <div class="banner">
+    <video autoplay loop muted playsinline>
+      <source src="GoodDay video ads (1).mp4" type="video/mp4">
+    </video>
+
+    <div class="navbar">
+      <img class="logo1" src="GoodDay2-removebg-preview.png" alt="GoodDay Logo">
+      <ul>
+        <li><a href="index.html">home</a></li> 
+        <li><a href="profil.html">profil</a></li>
+        <li><a href="galery.html">galery</a></li>
+        <li><a href="kontak.html">kontak</a></li>
+      </ul>
+    </div>
+
+    <div class="content">
+      <h1>GoodDay</h1>
+    </div>
+
+    <button type="button">eksplor</button>
+  </div>
+
+</body>
+</html>
